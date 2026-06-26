@@ -1,0 +1,152 @@
+import type { Config } from 'tailwindcss';
+import defaultTheme from 'tailwindcss/defaultTheme';
+
+const config: Config = {
+  content: [
+    './app/**/*.{js,ts,jsx,tsx}',
+    './components/**/*.{js,ts,jsx,tsx}',
+  ],
+  darkMode: 'class',
+  theme: {
+    screens: {
+      sm: '640px',
+      md: '768px',
+      lg: '1024px',
+      xl: '1280px',
+      '2xl': '1536px',
+    },
+    extend: {
+      colors: {
+        primary: {
+          50: '#F5F3FF',
+          100: '#EDE9FE',
+          200: '#DDD6FE',
+          300: '#C4B5FD',
+          400: '#A78BFA',
+          500: '#8B5CF6',
+          600: '#7C3AED',
+          700: '#6D28D9',
+          800: '#5B21B6',
+          900: '#4C1D95',
+          950: '#2E1065',
+        },
+        success: {
+          50: '#ECFDF5',
+          100: '#D1FAE5',
+          200: '#A7F3D0',
+          300: '#6EE7B7',
+          400: '#34D399',
+          500: '#10B981',
+          600: '#059669',
+          700: '#047857',
+          800: '#065F46',
+          900: '#064E3B',
+        },
+        warning: {
+          50: '#FFFBEB',
+          100: '#FEF3C7',
+          200: '#FDE68A',
+          300: '#FCD34D',
+          400: '#FBBF24',
+          500: '#F59E0B',
+          600: '#D97706',
+          700: '#B45309',
+          800: '#92400E',
+          900: '#78350F',
+        },
+        danger: {
+          50: '#FEF2F2',
+          100: '#FEE2E2',
+          200: '#FECACA',
+          300: '#FCA5A5',
+          400: '#F87171',
+          500: '#EF4444',
+          600: '#DC2626',
+          700: '#B91C1C',
+          800: '#991B1B',
+          900: '#7F1D1D',
+        },
+        info: {
+          50: '#EFF6FF',
+          100: '#DBEAFE',
+          200: '#BFDBFE',
+          300: '#93C5FD',
+          400: '#60A5FA',
+          500: '#3B82F6',
+          600: '#2563EB',
+          700: '#1D4ED8',
+          800: '#1E40AF',
+          900: '#1E3A8A',
+        },
+        stage: {
+          saved: 'var(--stage-saved)',
+          applied: 'var(--stage-applied)',
+          phone: 'var(--stage-phone)',
+          interview: 'var(--stage-interview)',
+          offer: 'var(--stage-offer)',
+          rejected: 'var(--stage-rejected)',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', ...defaultTheme.fontFamily.sans],
+        mono: ['JetBrains Mono', ...defaultTheme.fontFamily.mono],
+      },
+      fontSize: {
+        xs: ['12px', { lineHeight: '16px' }],
+        sm: ['14px', { lineHeight: '20px' }],
+        base: ['16px', { lineHeight: '24px' }],
+        lg: ['18px', { lineHeight: '26px' }],
+        xl: ['24px', { lineHeight: '32px' }],
+        '2xl': ['32px', { lineHeight: '40px' }],
+        '3xl': ['48px', { lineHeight: '56px' }],
+      },
+      letterSpacing: {
+        tight: '-0.02em',
+        normal: '0',
+        wide: '0.02em',
+      },
+      spacing: {
+        'kanban-card-width': '280px',
+        'sidebar-width': '240px',
+        'sidebar-collapsed': '64px',
+      },
+      borderRadius: {
+        'radius-sm': '4px',
+        'radius-md': '8px',
+        'radius-lg': '12px',
+        'radius-xl': '16px',
+        'radius-2xl': '24px',
+      },
+      boxShadow: {
+        'shadow-card': '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
+        'shadow-card-hover': '0 4px 6px -1px rgba(0, 0, 0, 0.1)',
+        'shadow-drag': '0 25px 50px -12px rgba(99, 102, 241, 0.25)',
+        'shadow-modal': '0 10px 15px -3px rgba(0, 0, 0, 0.1)',
+        'shadow-drawer': '0 20px 25px -5px rgba(0, 0, 0, 0.1)',
+      },
+      keyframes: {
+        shimmer: {
+          '0%': { backgroundPosition: '-200% 0' },
+          '100%': { backgroundPosition: '200% 0' },
+        },
+        'pulse-once': {
+          '0%, 100%': { transform: 'scale(1)' },
+          '50%': { transform: 'scale(1.5)' },
+        },
+        shake: {
+          '0%, 100%': { transform: 'translateX(0)' },
+          '20%, 60%': { transform: 'translateX(-4px)' },
+          '40%, 80%': { transform: 'translateX(4px)' },
+        },
+      },
+      animation: {
+        shimmer: 'shimmer 1.5s ease infinite',
+        'pulse-once': 'pulse-once 0.3s ease-out',
+        shake: 'shake 0.3s ease-in-out',
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;
